@@ -117,6 +117,8 @@ B.E. Computer Science & Engineering graduate from **Anna University, Trichy** (C
 
 | Project | Description | Stack | Link |
 |:--------|:------------|:------|:-----|
+| **PMOMONK** | AI-powered Delivery Intelligence platform · portfolio dashboards, RAID tracking, Executive AI Copilot | Next.js 16, React 19, TypeScript, Claude (Vercel AI SDK) | [GitHub](https://github.com/Mukunth1004/pmomonk) |
+| **Aether — AI Automation Agency** | Marketing site for an AI automation agency · custom AI systems that eliminate repetitive work | Next.js, TypeScript, Tailwind CSS, Motion | [GitHub](https://github.com/Mukunth1004/ai-automation-agency) |
 | **AI Document Intelligence** | RAG Q&A platform · 4 doc formats · pgvector · <500ms · Redis · JWT | FastAPI, Next.js, pgvector, Redis, Gemini | [GitHub](https://github.com/Mukunth1004/ai-document-intelligence) |
 | **NeuralServe** | Transformer inference · DistilBERT ONNX · 1,000+ RPM · 4x throughput | PyTorch, ONNX, FastAPI, PostgreSQL | [GitHub](https://github.com/Mukunth1004/NeuralServe) |
 | **CloudDeployX** | GCP Cloud Run · GitHub Actions CI/CD · Workload Identity · auto-scale | FastAPI, Docker, GCP, GitHub Actions | [GitHub](https://github.com/Mukunth1004/CloudDeployX) |
