@@ -60,10 +60,6 @@
 ## Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Mukunth1004&theme=transparent&hide_border=true&ring=14b8a6&fire=14b8a6&currStreakLabel=14b8a6" alt="GitHub streak" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mukunth1004/Mukunth1004/output/snake-dark.svg" />
     <img src="https://raw.githubusercontent.com/Mukunth1004/Mukunth1004/output/snake.svg" alt="Contribution graph" />
