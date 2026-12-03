@@ -1,45 +1,70 @@
-### Mukunthan Karuppaiah S
+<div align="center">
 
-**Backend & Infrastructure Engineer.** I build the systems behind Solana data products: streaming gateways, server and GPU provisioning, billing, and the platforms customers use on top.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2800&pause=900&color=14F195&center=true&vCenter=true&width=760&height=48&lines=Mukunthan+Karuppaiah+S;Backend+%26+Infrastructure+Engineer;Solana+%C2%B7+Rust+%C2%B7+Kubernetes+%C2%B7+PostgreSQL" alt="Mukunthan Karuppaiah S, Backend & Infrastructure Engineer" />
 
-[Portfolio](https://mukunthan-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/s-mukunth1004) · [Email](mailto:mukunth.s1004@gmail.com)
+<p>
+  <a href="https://mukunthan-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0b0f14?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/s-mukunth1004"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mukunth.s1004@gmail.com"><img src="https://img.shields.io/badge/Email-1f2937?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
----
+</div>
 
-#### Work
+```rust
+let me = Engineer {
+    focus:  &["Solana data infrastructure", "backend services", "servers & GPU compute"],
+    builds: &["gRPC & shred streaming gateways", "billing engines", "provisioning pipelines"],
+    ships:  &["Rust", "TypeScript", "PostgreSQL", "Kubernetes", "CI/CD"],
+};
+```
 
-**CLR3** · Backend & Infrastructure Engineer · Feb 2026 – Present
+### 🛠️ Stack
 
-- Migrated a Solana RPC provider's customer base (~1,900 workspaces) onto a new multi-tenant platform: tenant isolation in PostgreSQL, per-workspace switches, a pilot phase and rollback rules.
-- Built gRPC and shred-stream gateway operations: per-plan access, automatic data caps that pause only the gRPC stream, and self-stopping timed trials.
-- Added per-connection kill to the Rust streaming gateway, so operators can close one live gRPC or WebSocket stream without touching the rest.
-- Designed the billing engine: Stripe subscriptions, on-chain USDC/SOL payments, idempotent webhook provisioning and nightly reconcile jobs on Kubernetes.
-- Automated server provisioning on bare-metal hypervisors, from paid order to placement, VM build and a one-time credential email, plus Firecracker microVM consoles.
-- Run GitLab CI/CD on Kubernetes for 5+ sites: test, build, deploy and verify in about 68 seconds.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=rust,ts,js,py,postgres,redis,mysql&perline=7&theme=dark" alt="Languages and databases" /><br/>
+  <img src="https://skillicons.dev/icons?i=kubernetes,docker,nginx,linux,gitlab,githubactions,gcp&perline=7&theme=dark" alt="Infrastructure" /><br/>
+  <img src="https://skillicons.dev/icons?i=aws,nodejs,fastapi,nextjs,react,pytorch,tensorflow&perline=7&theme=dark" alt="Frameworks" />
+</p>
 
-**Soft Suave Technologies** · Software Development Engineer · Aug 2025 – Jan 2026
+<p align="center">
+  <img src="https://img.shields.io/badge/Solana-0b0f14?style=for-the-badge&logo=solana&logoColor=14F195" alt="Solana" />
+  <img src="https://img.shields.io/badge/gRPC-0b0f14?style=for-the-badge&logo=google&logoColor=4285F4" alt="gRPC" />
+  <img src="https://img.shields.io/badge/Stripe-0b0f14?style=for-the-badge&logo=stripe&logoColor=635BFF" alt="Stripe" />
+  <img src="https://img.shields.io/badge/Firecracker-0b0f14?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="Firecracker" />
+  <img src="https://img.shields.io/badge/Proxmox-0b0f14?style=for-the-badge&logo=proxmox&logoColor=E57000" alt="Proxmox" />
+</p>
 
-- Full-stack product work: FastAPI and Node.js services on PostgreSQL and Redis, React and Next.js frontends, Docker and CI/CD.
+### 💼 Experience
 
----
+| | Company | Role | Period |
+|:-:|:--|:--|:--|
+| 🟢 | **CLR3** | Backend & Infrastructure Engineer | Feb 2026 – Present |
+| ⚪ | **Soft Suave Technologies** | Software Development Engineer | Aug 2025 – Jan 2026 |
 
-#### Open source
+### 🔓 Open Source
 
-| Project | Change | Result |
+| Project | Pull request | Impact |
 |:--|:--|:--|
-| [apache/arrow-rs #12540](https://github.com/apache/arrow-rs/pull/12540) · Rust | Skip the per-element probe when decoding `FixedSizeList` rows | 6.23 ms → 123 µs (8 values), 153 ms → 5.6 ms (768 values) |
-| [python/mypy #22593](https://github.com/python/mypy/pull/22593) · Python | Fix a crash when merging conditional overloads | Crash and dropped `if` bodies fixed in both parsers |
+| <img src="https://skillicons.dev/icons?i=rust" width="16" /> **apache/arrow-rs** | [#12540](https://github.com/apache/arrow-rs/pull/12540) Faster `FixedSizeList` row decoding | `6.23 ms → 123 µs` |
+| <img src="https://skillicons.dev/icons?i=py" width="16" /> **python/mypy** | [#22593](https://github.com/python/mypy/pull/22593) Fix crash merging conditional overloads | crash fixed in both parsers |
 
----
+### 🚀 Projects
 
-#### Projects
+| Project | What it is | Stack |
+|:--|:--|:--|
+| [**NeuralServe**](https://github.com/Mukunth1004/NeuralServe) | Transformer inference on ONNX Runtime with dynamic batching | `Python` `ONNX` `FastAPI` `PostgreSQL` |
+| [**AI Document Intelligence**](https://github.com/Mukunth1004/ai-document-intelligence) | RAG Q&A with pgvector search and Redis caching | `FastAPI` `pgvector` `Redis` `Next.js` |
+| [**CloudDeployX**](https://github.com/Mukunth1004/CloudDeployX) | FastAPI on Cloud Run with a GitHub Actions pipeline | `Docker` `GitHub Actions` `GCP` |
 
-- **[NeuralServe](https://github.com/Mukunth1004/NeuralServe)**: DistilBERT inference on ONNX Runtime behind FastAPI, with dynamic batching, Rust-backed tokenizers and latency metrics.
-- **[AI Document Intelligence](https://github.com/Mukunth1004/ai-document-intelligence)**: retrieval-augmented Q&A over PDF, DOCX and Markdown with pgvector search, Redis caching and a Next.js frontend.
-- **[CloudDeployX](https://github.com/Mukunth1004/CloudDeployX)**: FastAPI on Google Cloud Run, shipped by a GitHub Actions test, build and deploy pipeline.
+### 📈 Activity
 
----
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Mukunth1004&theme=github-dark-blue&hide_border=true&background=0b0f14&ring=14F195&fire=14F195&currStreakLabel=14F195" alt="GitHub streak" />
+</p>
 
-#### Stack
-
-`Rust` `TypeScript` `Python` · `Solana` `gRPC` `WebSockets` · `PostgreSQL` `Redis` · `Kubernetes` `Docker` `GitLab CI` `GitHub Actions` · `Stripe` · `Next.js` `React` `FastAPI` `Node.js`
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mukunth1004/Mukunth1004/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Mukunth1004/Mukunth1004/output/snake.svg" alt="Contribution graph animation" />
+  </picture>
+</p>
