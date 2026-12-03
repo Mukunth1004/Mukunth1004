@@ -1,25 +1,31 @@
-<h1 align="center">Mukunthan Karuppaiah S</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+  <img src="assets/header-light.svg" width="100%" alt="Mukunthan Karuppaiah S, Backend & Infrastructure Engineer at CLR3" />
+</picture>
 
 <p align="center">
-  <b>Backend & Infrastructure Engineer</b> at CLR3<br/>
-  I build and run the backend behind Solana infrastructure products: RPC and data streaming, trading tools, server provisioning and billing.
-</p>
-
-<p align="center">
-  <a href="https://mukunthan-portfolio-z7if.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" height="24" /></a>
-  <a href="https://www.linkedin.com/in/s-mukunth1004"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" height="24" /></a>
-  <a href="mailto:mukunth.s1004@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=flat-square&logo=gmail&logoColor=white" alt="Email" height="24" /></a>
+  <a href="https://mukunthan-portfolio-z7if.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/s-mukunth1004"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mukunth.s1004@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <br/>
 
 ## Experience
 
-**CLR3** · Backend & Infrastructure Engineer<br/>
-<sub>Feb 2026 – Present</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg" />
+  <img src="assets/experience-light.svg" width="100%" alt="Experience: CLR3, Backend & Infrastructure Engineer, Feb 2026 to present; Soft Suave Technologies, Software Development Engineer, Aug 2025 to Jan 2026" />
+</picture>
 
-**Soft Suave Technologies** · Software Development Engineer<br/>
-<sub>Aug 2025 – Jan 2026</sub>
+<br/>
+
+## Open source
+
+<a href="https://github.com/apache/arrow-rs/pull/12540"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="16" height="16" /></a> &nbsp;**[apache/arrow-rs #12540](https://github.com/apache/arrow-rs/pull/12540)**: faster row decoding for fixed-size lists, up to 50x <sub>`Rust` · in review</sub><br/>
+<a href="https://github.com/python/mypy/pull/22593"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="16" height="16" /></a> &nbsp;**[python/mypy #22593](https://github.com/python/mypy/pull/22593)**: fix a crash when merging conditional overloads <sub>`Python` · in review</sub>
+
+<br/>
 
 <br/>
 
@@ -32,11 +38,6 @@
 
 <br/>
 
-## Open source
-
-<a href="https://github.com/apache/arrow-rs/pull/12540"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="16" height="16" /></a> &nbsp;**[apache/arrow-rs #12540](https://github.com/apache/arrow-rs/pull/12540)**: faster row decoding for fixed-size lists, up to 50x <sub>`Rust` · in review</sub><br/>
-<a href="https://github.com/python/mypy/pull/22593"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="16" height="16" /></a> &nbsp;**[python/mypy #22593](https://github.com/python/mypy/pull/22593)**: fix a crash when merging conditional overloads <sub>`Python` · in review</sub>
-
 <br/>
 
 ## Stack
@@ -45,7 +46,9 @@
   <img src="https://skillicons.dev/icons?i=rust,ts,py,postgres,redis,kubernetes,docker,linux,nginx,gitlab,githubactions,nodejs,fastapi,nextjs,react&theme=dark" alt="Rust, TypeScript, Python, PostgreSQL, Redis, Kubernetes, Docker, Linux, Nginx, GitLab, GitHub Actions, Node.js, FastAPI, Next.js, React" />
 </p>
 
-<sub>Also: Solana · gRPC · WebSockets · Stripe · Firecracker · Proxmox</sub>
+**Also:** Solana · gRPC · WebSockets · Stripe · Firecracker · Proxmox
+
+<br/>
 
 <br/>
 
@@ -54,6 +57,8 @@
 **[NeuralServe](https://github.com/Mukunth1004/NeuralServe)**: transformer inference on ONNX Runtime behind FastAPI, with dynamic batching and latency metrics<br/>
 **[AI Document Intelligence](https://github.com/Mukunth1004/ai-document-intelligence)**: ask questions across PDF, DOCX and Markdown, answered with pgvector search and Redis caching<br/>
 **[CloudDeployX](https://github.com/Mukunth1004/CloudDeployX)**: a FastAPI service that ships to Google Cloud Run on every merge through GitHub Actions
+
+<br/>
 
 <br/>
 

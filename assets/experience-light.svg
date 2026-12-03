@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="470" viewBox="0 0 1280 470" role="img" aria-label="Experience: CLR3, Backend and Infrastructure Engineer, Feb 2026 to present; Soft Suave Technologies, Software Development Engineer, Aug 2025 to Jan 2026">
+<style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+@keyframes fill{from{stroke-dashoffset:360}to{stroke-dashoffset:0}}
+.rail{stroke-dasharray:360;animation:fill 2.4s cubic-bezier(.2,.7,.2,1) .2s both}
+@media (prefers-reduced-motion:reduce){.rail{animation:none;stroke-dasharray:none}}
+</style>
+<rect width="1280" height="470" rx="18" fill="#fbfcfe"/>
+<rect x=".5" y=".5" width="1279" height="469" rx="18" fill="none" stroke="#e3e8f0"/>
+<line x1="72" y1="62" x2="72" y2="414" stroke="#e3e8f0" stroke-width="2"/>
+<line class="rail" x1="72" y1="62" x2="72" y2="414" stroke="#3550e6" stroke-width="2"/>
+<circle cx="72" cy="70" r="7" fill="#fbfcfe" stroke="#3550e6" stroke-width="2"/>
+<circle cx="72" cy="70" r="3" fill="#3550e6"/>
+<text x="108" y="78" class="sans" font-size="26" font-weight="700" letter-spacing="-.4" fill="#0f172a">CLR3</text>
+<text x="1216" y="76" text-anchor="end" class="mono" font-size="14" fill="#3550e6">Feb 2026 – Present</text>
+<text x="108" y="108" class="sans" font-size="17" font-weight="600" fill="#3550e6">Backend &amp; Infrastructure Engineer</text>
+<text x="108" y="132" class="sans" font-size="15" fill="#8792a5">Solana RPC, gRPC &amp; shred streaming, trading tools</text>
+<text x="108" y="162" class="mono" font-size="13" fill="#0d9e75">→</text><text x="130" y="162" class="sans" font-size="15.5" fill="#526077">Moved ~1,900 customer workspaces to a new multi-tenant platform</text>
+<text x="108" y="187" class="mono" font-size="13" fill="#0d9e75">→</text><text x="130" y="187" class="sans" font-size="15.5" fill="#526077">Live stream controls in the Rust gRPC / WebSocket gateway</text>
+<text x="108" y="212" class="mono" font-size="13" fill="#0d9e75">→</text><text x="130" y="212" class="sans" font-size="15.5" fill="#526077">Card + on-chain USDC/SOL billing with idempotent provisioning</text>
+<rect x="1147" y="95" width="69" height="24" rx="6" fill="#f3f6fb" stroke="#e3e8f0"/><text x="1157" y="111.5" class="mono" font-size="12.5" fill="#526077">Solana</text>
+<rect x="1037" y="95" width="102" height="24" rx="6" fill="#f3f6fb" stroke="#e3e8f0"/><text x="1047" y="111.5" class="mono" font-size="12.5" fill="#526077">TypeScript</text>
+<rect x="976" y="95" width="53" height="24" rx="6" fill="#f3f6fb" stroke="#e3e8f0"/><text x="986" y="111.5" class="mono" font-size="12.5" fill="#526077">Rust</text>
+<rect x="1114" y="125" width="102" height="24" rx="6" fill="#f3f6fb" stroke="#e3e8f0"/><text x="1124" y="141.5" class="mono" font-size="12.5" fill="#526077">Kubernetes</text>
+<rect x="1004" y="125" width="102" height="24" rx="6" fill="#f3f6fb" stroke="#e3e8f0"/><text x="1014" y="141.5" class="mono" font-size="12.5" fill="#526077">PostgreSQL</text>
+<rect x="943" y="125" width="53" height="24" rx="6" fill="#f3f6fb" stroke="#e3e8f0"/><text x="953" y="141.5" class="mono" font-size="12.5" fill="#526077">gRPC</text>
+<circle cx="72" cy="270" r="7" fill="#fbfcfe" stroke="#8792a5" stroke-width="2"/>
+<text x="108" y="278" class="sans" font-size="26" font-weight="700" letter-spacing="-.4" fill="#0f172a">Soft Suave Technologies</text>
+<text x="1216" y="276" text-anchor="end" class="mono" font-size="14" fill="#526077">Aug 2025 – Jan 2026</text>
+<text x="108" y="308" class="sans" font-size="17" font-weight="600" fill="#526077">Software Development Engineer</text>
+<text x="108" y="332" class="sans" font-size="15" fill="#8792a5">Backend services for client products</text>
+<text x="108" y="362" class="mono" font-size="13" fill="#0d9e75">→</text><text x="130" y="362" class="sans" font-size="15.5" fill="#526077">REST APIs in FastAPI and Node.js on PostgreSQL</text>
+<text x="108" y="387" class="mono" font-size="13" fill="#0d9e75">→</text><text x="130" y="387" class="sans" font-size="15.5" fill="#526077">Redis caching and zero-downtime database migrations</text>
+<text x="108" y="412" class="mono" font-size="13" fill="#0d9e75">→</text><text x="130" y="412" class="sans" font-size="15.5" fill="#526077">Docker releases through GitLab CI/CD and Helm</text>
+<rect x="1139" y="295" width="77" height="24" rx="6" fill="#f3f6fb" stroke="#e3e8f0"/><text x="1149" y="311.5" class="mono" font-size="12.5" fill="#526077">Node.js</text>
+<rect x="1053" y="295" width="77" height="24" rx="6" fill="#f3f6fb" stroke="#e3e8f0"/><text x="1063" y="311.5" class="mono" font-size="12.5" fill="#526077">FastAPI</text>
+<rect x="976" y="295" width="69" height="24" rx="6" fill="#f3f6fb" stroke="#e3e8f0"/><text x="986" y="311.5" class="mono" font-size="12.5" fill="#526077">Python</text>
+<rect x="1147" y="325" width="69" height="24" rx="6" fill="#f3f6fb" stroke="#e3e8f0"/><text x="1157" y="341.5" class="mono" font-size="12.5" fill="#526077">Docker</text>
+<rect x="1078" y="325" width="61" height="24" rx="6" fill="#f3f6fb" stroke="#e3e8f0"/><text x="1088" y="341.5" class="mono" font-size="12.5" fill="#526077">Redis</text>
+<rect x="968" y="325" width="102" height="24" rx="6" fill="#f3f6fb" stroke="#e3e8f0"/><text x="978" y="341.5" class="mono" font-size="12.5" fill="#526077">PostgreSQL</text>
+</svg>
