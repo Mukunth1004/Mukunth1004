@@ -15,10 +15,11 @@
 
 ## Experience
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg" />
-  <img src="assets/experience-light.svg" width="100%" alt="Experience: CLR3, Backend & Infrastructure Engineer, Feb 2026 to present; Soft Suave Technologies, Software Development Engineer, Aug 2025 to Jan 2026" />
-</picture>
+**CLR3** · Backend & Infrastructure Engineer<br/>
+<sub>Feb 2026 – Present</sub>
+
+**Soft Suave Technologies** · Software Development Engineer<br/>
+<sub>Aug 2025 – Jan 2026</sub>
 
 <br/>
 
