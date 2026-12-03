@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Backend & Infrastructure Engineer</b> at <b>CLR3</b><br/>
-  I build the backend behind Solana infrastructure products: RPC nodes, real-time data streams, trading tools, server provisioning and billing.<br/>
+  I build the backend behind Solana infrastructure products: RPC nodes, real-time data streams, server provisioning and billing.<br/>
   🦀 Rust &nbsp;·&nbsp; ⚡ Solana &nbsp;·&nbsp; ☸️ Kubernetes &nbsp;·&nbsp; 🐘 PostgreSQL
 </p>
 
@@ -26,7 +26,6 @@
 
 - <img src="assets/nolimitnodes.png" width="16" height="16" /> **[NoLimitNodes](https://nolimitnodes.com)**: Solana RPC nodes, Yellowstone gRPC and ShredStream
 - <img src="assets/shredstream.png" width="16" height="16" /> **[ShredStream.sh](https://shredstream.sh)**: raw Solana shreds delivered over UDP
-- <img src="assets/quants.svg" width="16" height="16" /> **[quants.sh](https://quants.sh)**: Solana trading with an AI assistant, backtesting and live trading
 - <img src="assets/preconfs.png" width="16" height="16" /> **[PreConfs](https://preconfs.io)**: Solana preconfirmations over gRPC
 
 ## 🛠️ Stack
