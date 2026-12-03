@@ -1,7 +1,9 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-  <img src="assets/header-light.svg" width="100%" alt="Mukunthan Karuppaiah S, Backend & Infrastructure Engineer at CLR3" />
-</picture>
+<h1 align="center">Mukunthan Karuppaiah S</h1>
+
+<p align="center">
+  <b>Backend & Infrastructure Engineer</b> at CLR3<br/>
+  I build and run the backend behind Solana infrastructure products: RPC and data streaming, trading tools, server provisioning and billing.
+</p>
 
 <p align="center">
   <a href="https://mukunthan-portfolio-z7if.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
