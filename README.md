@@ -3,7 +3,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2800&pause=900&color=14F195&center=true&vCenter=true&width=760&height=48&lines=Mukunthan+Karuppaiah+S;Backend+%26+Infrastructure+Engineer;Solana+%C2%B7+Rust+%C2%B7+Kubernetes+%C2%B7+PostgreSQL" alt="Mukunthan Karuppaiah S, Backend & Infrastructure Engineer" />
 
 <p>
-  <a href="https://mukunthan-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0b0f14?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://mukunthan-portfolio-z7if.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0b0f14?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/s-mukunth1004"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:mukunth.s1004@gmail.com"><img src="https://img.shields.io/badge/Email-1f2937?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
