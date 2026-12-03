@@ -1,8 +1,14 @@
-<h1 align="center">Mukunthan Karuppaiah S</h1>
+<h1 align="center">Hi, I'm Mukunthan 👋</h1>
+
+<h3 align="center">Backend & Infrastructure Engineer at CLR3</h3>
 
 <p align="center">
-  <b>Backend & Infrastructure Engineer</b> at CLR3<br/>
-  I build and run the backend behind Solana infrastructure products: RPC and data streaming, trading tools, server provisioning and billing.
+  I build the backend behind Solana infrastructure products:<br/>
+  RPC nodes, real-time data streams, trading tools, server provisioning and billing.
+</p>
+
+<p align="center">
+  🦀 Rust &nbsp;·&nbsp; ⚡ Solana &nbsp;·&nbsp; ☸️ Kubernetes &nbsp;·&nbsp; 🐘 PostgreSQL
 </p>
 
 <p align="center">
@@ -13,22 +19,20 @@
 
 <br/>
 
-## Experience
-
-**CLR3** · Backend & Infrastructure Engineer<br/>
-<sub>Feb 2026 – Present</sub>
-
-**Soft Suave Technologies** · Software Development Engineer<br/>
-<sub>Aug 2025 – Jan 2026</sub>
-
-<br/>
-
 ## Open source
 
 <a href="https://github.com/apache/arrow-rs/pull/12540"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="16" height="16" /></a> &nbsp;**[apache/arrow-rs #12540](https://github.com/apache/arrow-rs/pull/12540)**: faster row decoding for fixed-size lists, up to 50x <sub>`Rust` · in review</sub><br/>
 <a href="https://github.com/python/mypy/pull/22593"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="16" height="16" /></a> &nbsp;**[python/mypy #22593](https://github.com/python/mypy/pull/22593)**: fix a crash when merging conditional overloads <sub>`Python` · in review</sub>
 
 <br/>
+
+## Experience
+
+### CLR3 · Backend & Infrastructure Engineer
+*Feb 2026 – Present*
+
+### Soft Suave Technologies · Software Development Engineer
+*Aug 2025 – Jan 2026*
 
 <br/>
 
@@ -38,8 +42,6 @@
 <img src="assets/shredstream.png" width="16" height="16" /> &nbsp;**[ShredStream.sh](https://shredstream.sh)**: raw Solana shreds delivered over UDP<br/>
 <img src="assets/quants.svg" width="16" height="16" /> &nbsp;**[quants.sh](https://quants.sh)**: Solana trading with an AI assistant, backtesting and live trading<br/>
 <img src="assets/preconfs.png" width="16" height="16" /> &nbsp;**[PreConfs](https://preconfs.io)**: Solana preconfirmations over gRPC
-
-<br/>
 
 <br/>
 
@@ -53,15 +55,11 @@
 
 <br/>
 
-<br/>
-
 ## Projects
 
 **[NeuralServe](https://github.com/Mukunth1004/NeuralServe)**: transformer inference on ONNX Runtime behind FastAPI, with dynamic batching and latency metrics<br/>
 **[AI Document Intelligence](https://github.com/Mukunth1004/ai-document-intelligence)**: ask questions across PDF, DOCX and Markdown, answered with pgvector search and Redis caching<br/>
 **[CloudDeployX](https://github.com/Mukunth1004/CloudDeployX)**: a FastAPI service that ships to Google Cloud Run on every merge through GitHub Actions
-
-<br/>
 
 <br/>
 
