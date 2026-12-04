@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Mukunthan Karuppaiah S 👋</h1>
+<h1 align="center">Hi, I'm Mukunthan S ⚡</h1>
 
 ## 🚀 Products I Work On
 
