@@ -12,11 +12,6 @@
   <a href="mailto:mukunth.s1004@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-## 🔓 Open Source
-
-- <img src="https://skillicons.dev/icons?i=github&theme=dark" width="16" height="16" /> **[apache/arrow-rs #12540](https://github.com/apache/arrow-rs/pull/12540)**: faster row decoding for fixed-size lists, up to 50x · `Rust` · in review
-- <img src="https://skillicons.dev/icons?i=github&theme=dark" width="16" height="16" /> **[python/mypy #22593](https://github.com/python/mypy/pull/22593)**: fix a crash when merging conditional overloads · `Python` · in review
-
 ## 💼 Experience
 
 - **CLR3** · Backend & Infrastructure Engineer · Feb 2026 – Present
